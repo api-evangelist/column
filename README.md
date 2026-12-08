@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Column is a chartered nationally-regulated bank purpose-built for developer APIs. Offers ACH, wires, FedNow, checks, BIN sponsorship, and bank-direct ledgering.
+Column is a nationally chartered bank that provides a programmable banking platform for fintechs and technology companies. It offers API‑driven services to move, hold, and lend dollars at scale, including operating accounts, domestic and international payments, card programs, and lending infrastructure. The platform is built from scratch with direct connections to the Federal Reserve, The Clearing House, and global networks.
 
 **Areas:** Fintech · Banking · Banking as a Service · ACH · Wires · Embedded Finance
 
@@ -72,39 +72,93 @@ Column is a chartered nationally-regulated bank purpose-built for developer APIs
 
 Everything profiled for Column is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/column/](https://apis.io/providers/column/)** — or go straight to one of the APIs or properties below.
 
-### APIs (21)
+### APIs (32)
 
-- [Column ACH Transfers API](https://apis.io/apis/column/column-ach-transfers-api/) — Originate and receive ACH transfers with returns and reversal handling.
-- [Column Wire Transfers API](https://apis.io/apis/column/column-wire-transfers-api/) — Send domestic wires with drawdowns and return-request workflows.
-- [Column International Wires API](https://apis.io/apis/column/column-international-wires-api/) — Cross-border wires with FX quoting and amendments.
-- [Column Realtime Transfers API](https://apis.io/apis/column/column-realtime-transfers-api/) — Instant RTP/FedNow transfers and Request for Payment (RFP).
-- [Column Book Transfers API](https://apis.io/apis/column/column-book-transfers-api/) — Internal ledger movements between Column accounts.
 - [Column Check Services API](https://apis.io/apis/column/column-check-services-api/) — Issue, print, mail and deposit physical checks.
 - [Column Lending API](https://apis.io/apis/column/column-lending-api/) — Loan disbursements, payments, sales and reporting.
 - [Column Entities & Accounts API](https://apis.io/apis/column/column-entities-accounts-api/) — Person and business entity onboarding plus bank accounts and account numbers.
 - [Column Webhooks](https://apis.io/apis/column/column-webhooks/) — HMAC-SHA256 signed event callbacks for ACH, wire, international wire (SWIFT), realtime (RTP/FedNow), book transfers, checks, bank accounts, identity…
-- [Column Account Numbers API](https://apis.io/apis/column/column-account-numbers-api/) — The Account Numbers API from Column — 2 operation(s) for account numbers.
-- [Column ACH Transfers API](https://apis.io/apis/column/column-ach-transfers-api/) — The ACH Transfers API from Column — 4 operation(s) for ach transfers.
-- [Column Bank Accounts API](https://apis.io/apis/column/column-bank-accounts-api/) — The Bank Accounts API from Column — 2 operation(s) for bank accounts.
-- [Column Book Transfers API](https://apis.io/apis/column/column-book-transfers-api/) — The Book Transfers API from Column — 2 operation(s) for book transfers.
-- [Column Check Transfers API](https://apis.io/apis/column/column-check-transfers-api/) — The Check Transfers API from Column — 3 operation(s) for check transfers.
-- [Column Counterparties API](https://apis.io/apis/column/column-counterparties-api/) — The Counterparties API from Column — 2 operation(s) for counterparties.
-- [Column Entities API](https://apis.io/apis/column/column-entities-api/) — The Entities API from Column — 4 operation(s) for entities.
-- [Column Events API](https://apis.io/apis/column/column-events-api/) — The Events API from Column — 2 operation(s) for events.
-- [Column International Wires API](https://apis.io/apis/column/column-international-wires-api/) — The International Wires API from Column — 2 operation(s) for international wires.
-- [Column Realtime Transfers API](https://apis.io/apis/column/column-realtime-transfers-api/) — The Realtime Transfers API from Column — 2 operation(s) for realtime transfers.
-- [Column Webhooks API](https://apis.io/apis/column/column-webhooks-api/) — The Webhooks API from Column — 2 operation(s) for webhooks.
-- [Column Wire Transfers API](https://apis.io/apis/column/column-wire-transfers-api/) — The Wire Transfers API from Column — 2 operation(s) for wire transfers.
+- [Column Account Number API](https://apis.io/apis/column/column-accountnumber-api/) — The AccountNumber API from Column, for accountnumber.
+- [Column Cards API](https://apis.io/apis/column/column-cards-api/) — The Cards API from Column, for cards.
+- [Column Counterparty API](https://apis.io/apis/column/column-counterparty-api/) — The Counterparty API from Column, for counterparty.
+- [Column Documents API](https://apis.io/apis/column/column-documents-api/) — The Documents API from Column, for documents.
+- [Column Event API](https://apis.io/apis/column/column-event-api/) — The Event API from Column, for event.
+- [Column Financial Institution API](https://apis.io/apis/column/column-financialinstitution-api/) — The FinancialInstitution API from Column, for financialinstitution.
+- [Column Identity Entity API](https://apis.io/apis/column/column-identityentity-api/) — The IdentityEntity API from Column, for identityentity.
+- [Column Lending Disbursements API](https://apis.io/apis/column/column-lendingdisbursements-api/) — The LendingDisbursements API from Column, for lendingdisbursements.
+- [Column Lending Loan API](https://apis.io/apis/column/column-lendingloan-api/) — The LendingLoan API from Column, for lendingloan.
+- [Column Lending Payments API](https://apis.io/apis/column/column-lendingpayments-api/) — The LendingPayments API from Column, for lendingpayments.
+- [Column Lending Sale API](https://apis.io/apis/column/column-lendingsale-api/) — The LendingSale API from Column, for lendingsale.
+- [Column Reporting API](https://apis.io/apis/column/column-reporting-api/) — The Reporting API from Column, for reporting.
+- [Column Tax Forms API](https://apis.io/apis/column/column-taxforms-api/) — The TaxForms API from Column, for taxforms.
+- [Column Transfer API](https://apis.io/apis/column/column-transfer-api/) — The Transfer API from Column, for transfer.
+- [Column ACH Transfers API](https://apis.io/apis/column/column-transferach-api/) — Originate and receive ACH transfers with returns and reversal handling.
+- [Column Transfer ACH Positive Pay Rules API](https://apis.io/apis/column/column-transferachpositivepayrules-api/) — The TransferACHPositivePayRules API from Column, for transferachpositivepayrules.
+- [Column Transfer Admin API](https://apis.io/apis/column/column-transferadmin-api/) — The TransferAdmin API from Column, for transferadmin.
+- [Column Book Transfers API](https://apis.io/apis/column/column-transferbook-api/) — Internal ledger movements between Column accounts.
+- [Column Transfer Check API](https://apis.io/apis/column/column-transfercheck-api/) — The TransferCheck API from Column, for transfercheck.
+- [Column Transfer Check Lockbox API](https://apis.io/apis/column/column-transferchecklockbox-api/) — The TransferCheckLockbox API from Column, for transferchecklockbox.
+- [Column Transfer Checks API](https://apis.io/apis/column/column-transferchecks-api/) — The TransferChecks API from Column, for transferchecks.
+- [Column Realtime Transfers API](https://apis.io/apis/column/column-transferrealtime-api/) — Instant RTP/FedNow transfers and Request for Payment (RFP).
+- [Column International Wires API](https://apis.io/apis/column/column-transferswift-api/) — Cross-border wires with FX quoting and amendments.
+- [Column Wire Transfers API](https://apis.io/apis/column/column-transferwire-api/) — Send domestic wires with drawdowns and return-request workflows.
+- [Column Webhook API](https://apis.io/apis/column/column-webhook-api/) — The Webhook API from Column, for webhook.
+- [Column Transfer Fxtrade API](https://apis.io/apis/column/column-transferfxtrade-api/) — The TransferFxtrade API from Column, for transferfxtrade.
+- [Column Transfer Local API](https://apis.io/apis/column/column-transferlocal-api/) — The TransferLocal API from Column, for transferlocal.
+- [Column Bank Account API](https://apis.io/apis/column/column-bank-account-api/) — The Bank Account API from Column, for bank account.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Column Webhooks](https://apis.io/asyncapis/column/column-webhooks/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Column Agentic Access](https://apis.io/agentic-access/column/column-agentic-access/)
+
+#### JSON Schema (104)
+
+The data models the API reads and writes.
+
+- [AccountNumber](https://apis.io/schemas/column/column-account-number/)
+- [ACHPositivePayRuleResponse](https://apis.io/schemas/column/column-achpositive-pay-rule-response/)
+- [ACHTransfer](https://apis.io/schemas/column/column-achtransfer/)
+- [ApplyLoanCollateralRequest](https://apis.io/schemas/column/column-apply-loan-collateral-request/)
+- [BankAccountList](https://apis.io/schemas/column/column-bank-account-list/)
+- [BankAccountSummaryHistory](https://apis.io/schemas/column/column-bank-account-summary-history/)
+- [BankAccountWithDetails](https://apis.io/schemas/column/column-bank-account-with-details/)
+- [BookTransfer](https://apis.io/schemas/column/column-book-transfer/)
+- [BookTransferList](https://apis.io/schemas/column/column-book-transfer-list/)
+- [Card](https://apis.io/schemas/column/column-card/)
+- [CardDispute](https://apis.io/schemas/column/column-card-dispute/)
+- [CardToken](https://apis.io/schemas/column/column-card-token/)
+- [CardTransaction](https://apis.io/schemas/column/column-card-transaction/)
+- [CheckFrontImagingResponse](https://apis.io/schemas/column/column-check-front-imaging-response/)
+- [CheckTransfer](https://apis.io/schemas/column/column-check-transfer/)
+- [ClearBookTransferRequest](https://apis.io/schemas/column/column-clear-book-transfer-request/)
+- [clearDisbursementRequest](https://apis.io/schemas/column/column-clear-disbursement-request/)
+- [Counterparty](https://apis.io/schemas/column/column-counterparty/)
+- [CreateAccountNumberParams](https://apis.io/schemas/column/column-create-account-number-params/)
+- [CreateAchTransfer](https://apis.io/schemas/column/column-create-ach-transfer/)
+- [CreateACHPositivePayRuleRequest](https://apis.io/schemas/column/column-create-achpositive-pay-rule-request/)
+- [CreateAmendmentRequest](https://apis.io/schemas/column/column-create-amendment-request/)
+- [CreateBankAccountRequest](https://apis.io/schemas/column/column-create-bank-account-request/)
+- [CreateBookTransferRequest](https://apis.io/schemas/column/column-create-book-transfer-request/)
+- [CreateBusinessEntity](https://apis.io/schemas/column/column-create-business-entity/)
+- …and 79 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Column Context](https://apis.io/jsonld/column/column-context/)
 
 #### Collections (14)
 
@@ -124,6 +178,43 @@ Postman and Open Collection request collections.
 - [Column Account Numbers Realtime Transfers API](https://apis.io/collections/column/open-column-realtime-transfers-api/)
 - [Column Account Numbers Webhooks API](https://apis.io/collections/column/open-column-webhooks-api/)
 - [Column Account Numbers Wire Transfers API](https://apis.io/collections/column/open-column-wire-transfers-api/)
+
+#### Overlays (38)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Column Account Numbers Api Phrasing Overlay](https://apis.io/overlays/column/column-account-numbers-api-phrasing-overlay/)
+- [Column Accountnumber Api Phrasing Overlay](https://apis.io/overlays/column/column-accountnumber-api-phrasing-overlay/)
+- [Column Ach Transfers Api Phrasing Overlay](https://apis.io/overlays/column/column-ach-transfers-api-phrasing-overlay/)
+- [Column Bank Account Api Phrasing Overlay](https://apis.io/overlays/column/column-bank-account-api-phrasing-overlay/)
+- [Column Bank Accounts Api Phrasing Overlay](https://apis.io/overlays/column/column-bank-accounts-api-phrasing-overlay/)
+- [Column Book Transfers Api Phrasing Overlay](https://apis.io/overlays/column/column-book-transfers-api-phrasing-overlay/)
+- [Column Cards Api Phrasing Overlay](https://apis.io/overlays/column/column-cards-api-phrasing-overlay/)
+- [Column Check Transfers Api Phrasing Overlay](https://apis.io/overlays/column/column-check-transfers-api-phrasing-overlay/)
+- [Column Counterparties Api Phrasing Overlay](https://apis.io/overlays/column/column-counterparties-api-phrasing-overlay/)
+- [Column Counterparty Api Phrasing Overlay](https://apis.io/overlays/column/column-counterparty-api-phrasing-overlay/)
+- [Column Documents Api Phrasing Overlay](https://apis.io/overlays/column/column-documents-api-phrasing-overlay/)
+- [Column Entities Api Phrasing Overlay](https://apis.io/overlays/column/column-entities-api-phrasing-overlay/)
+- [Column Event Api Phrasing Overlay](https://apis.io/overlays/column/column-event-api-phrasing-overlay/)
+- [Column Events Api Phrasing Overlay](https://apis.io/overlays/column/column-events-api-phrasing-overlay/)
+- [Column Financialinstitution Api Phrasing Overlay](https://apis.io/overlays/column/column-financialinstitution-api-phrasing-overlay/)
+- [Column Identityentity Api Phrasing Overlay](https://apis.io/overlays/column/column-identityentity-api-phrasing-overlay/)
+- [Column International Wires Api Phrasing Overlay](https://apis.io/overlays/column/column-international-wires-api-phrasing-overlay/)
+- [Column Lendingdisbursements Api Phrasing Overlay](https://apis.io/overlays/column/column-lendingdisbursements-api-phrasing-overlay/)
+- [Column Lendingloan Api Phrasing Overlay](https://apis.io/overlays/column/column-lendingloan-api-phrasing-overlay/)
+- [Column Lendingpayments Api Phrasing Overlay](https://apis.io/overlays/column/column-lendingpayments-api-phrasing-overlay/)
+- [Column Lendingsale Api Phrasing Overlay](https://apis.io/overlays/column/column-lendingsale-api-phrasing-overlay/)
+- [Column Realtime Transfers Api Phrasing Overlay](https://apis.io/overlays/column/column-realtime-transfers-api-phrasing-overlay/)
+- [Column Reporting Api Phrasing Overlay](https://apis.io/overlays/column/column-reporting-api-phrasing-overlay/)
+- [Column Taxforms Api Phrasing Overlay](https://apis.io/overlays/column/column-taxforms-api-phrasing-overlay/)
+- [Column Transfer Api Phrasing Overlay](https://apis.io/overlays/column/column-transfer-api-phrasing-overlay/)
+- …and 13 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Column API Rules](https://apis.io/rules/column/column-rules/)
 
 #### Security (2)
 
@@ -155,39 +246,43 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://column.com/)
+- [Documentation](https://docs.column.com/)
 - [Getting started](https://docs.column.com/guides/getting-started)
 - [API reference](https://docs.column.com/api/)
 - [Changelog](https://column.com/changelog/)
 - [Blog](https://column.com/blog)
+- [Security](https://column.com/security/)
+- [Privacy policy](https://column.com/legal/privacy-notice/)
+- [GitHub](https://github.com/column)
 - [Status](https://status.column.com)
 
 ## API Evangelist rating
 
-**Kin Score 35.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 53.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 44.7 |
+| Contract quality | 61.1 |
+| Contract governance | 13.6 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 11.8 |
+| Access clarity | 14.9 |
 
-**Agent readiness 23.5** — agent-aware
+**Agent readiness 38.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | documented (partial credit) |
+| Reversibility Documented | verified |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -197,8 +292,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.4** — Banking & Open Finance
+**Regulatory alignment 4.7** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/column/](https://apis.io/providers/column/).
 
