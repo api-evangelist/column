@@ -105,7 +105,7 @@ Everything profiled for Column is published on APIs.io rather than in this repos
 - [Column Webhook API](https://apis.io/apis/column/column-webhook-api/) — The Webhook API from Column, for webhook.
 - [Column Transfer Fxtrade API](https://apis.io/apis/column/column-transferfxtrade-api/) — The TransferFxtrade API from Column, for transferfxtrade.
 - [Column Transfer Local API](https://apis.io/apis/column/column-transferlocal-api/) — The TransferLocal API from Column, for transferlocal.
-- [Column Bank Account API](https://apis.io/apis/column/column-bank-account-api/) — The Bank Account API from Column, for bank account.
+- [Column Bank Account API](https://apis.io/apis/column/column-bank-account-api/) — The Bank Account API from Column — 6 operation(s) for bank account.
 
 ### Published properties
 
@@ -123,7 +123,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Column Agentic Access](https://apis.io/agentic-access/column/column-agentic-access/)
 
-#### JSON Schema (104)
+#### JSON Schema (115)
 
 The data models the API reads and writes.
 
@@ -136,6 +136,7 @@ The data models the API reads and writes.
 - [BankAccountWithDetails](https://apis.io/schemas/column/column-bank-account-with-details/)
 - [BookTransfer](https://apis.io/schemas/column/column-book-transfer/)
 - [BookTransferList](https://apis.io/schemas/column/column-book-transfer-list/)
+- [CancelLocalTransferRequest](https://apis.io/schemas/column/column-cancel-local-transfer-request/)
 - [Card](https://apis.io/schemas/column/column-card/)
 - [CardDispute](https://apis.io/schemas/column/column-card-dispute/)
 - [CardToken](https://apis.io/schemas/column/column-card-token/)
@@ -151,8 +152,7 @@ The data models the API reads and writes.
 - [CreateAmendmentRequest](https://apis.io/schemas/column/column-create-amendment-request/)
 - [CreateBankAccountRequest](https://apis.io/schemas/column/column-create-bank-account-request/)
 - [CreateBookTransferRequest](https://apis.io/schemas/column/column-create-book-transfer-request/)
-- [CreateBusinessEntity](https://apis.io/schemas/column/column-create-business-entity/)
-- …and 79 more published on APIs.io
+- …and 90 more published on APIs.io
 
 #### JSON-LD (1)
 
